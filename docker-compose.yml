@@ -1,0 +1,9 @@
+services:
+  ampache:
+    image: ampache/ampache:latest
+    container_name: ampache
+    restart: unless-stopped
+    ports:
+      - "8085:80"
+    volumes:
+      - /media/mp3:/media:ro
